@@ -36,6 +36,27 @@ Built using Java, Kotlin, Firebase & MPAndroidChart.
 ## 🤖FlowerDetection- AI Object Detection App
 
 A real-time object detection Android application using a custom-trained TensorFlow Lite model.
+## Shebabondhu – Home Services Website (Software Testing & Maintenance Project)
+
+A Home Services web platform that connects users with local service providers (e.g., cleaning, plumbing, electrical).
+
+### Project Focus:
+
+#### Requirements Analysis: Collected and documented functional and non-functional requirements
+
+#### System Design: Created wireframes, flow diagrams, and database design for the platform
+
+#### Software Testing: Designed test cases, performed testing, and documented results
+
+#### Maintenance Planning: Suggested improvements and optimizations for future updates
+
+### Highlights:
+
+Project focused on SDLC, testing, and design principles
+
+Demonstrates ability to understand system architecture, user requirements, and quality assurance
+
+Showcases skills in documentation, planning, and maintenance of software projects
 
 # 📈 What I’m Currently Learning
 
